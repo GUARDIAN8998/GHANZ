@@ -1,52 +1,43 @@
-# GHANZ
 
-# Ghani's Digital Portfolio
+# LAN Network Configuration Lab
 
-Welcome to my personal portfolio website!
+## Project Overview
 
-## About Me
+This project documents the design and configuration
+of a Local Area Network (LAN) using Cisco Packet Tracer.
 
-My name is Ghani Fata Nihrir.
-I am a student at SMK PGRI 20 Jakarta,
-majoring in Computer and Network Engineering (TKJ).
+## Objectives
 
-My goal is to become a Network Engineer.
+- Understand LAN network topology.
+- Configure routers and switches.
+- Learn IP addressing.
+- Test network connectivity.
+- Document network configurations.
 
-## Skills
+## Tools and Devices
 
-- Fiber Optic
-- MikroTik
-- Computer Networking
-- Smartphone Repair
-- Linux Administration
-- Network Security
+- Cisco Packet Tracer
+- Cisco 1941 Router
+- Network Switch
+- Server
+- Printer
+- Desktop PC
 
-## Projects
+## Skills Practiced
 
-- Smart Room Security System
-- IDS Suricata with Debian 12
-- MikroTik Configuration
-- TKJ Learning Website
-- Fiber Optic Practice
+- Network Topology Design
+- IP Address Configuration
+- Basic Router Configuration
+- Switch Configuration
+- Network Connectivity Testing
 
-## Education
+## Project Status
+
+Planning and documentation.
+
+## Author
+
+Ghani Fata Nihrir
 
 SMK PGRI 20 Jakarta
 Computer and Network Engineering (TKJ)
-2024–2027
-
-## Technologies
-
-- HTML
-- CSS
-- JavaScript
-- GitHub Pages
-
-## Portfolio Website
-
-Visit my website:
-PASTE_YOUR_WEBSITE_LINK_HERE
-
----
-
-Created by Ghani Fata Nihrir.
